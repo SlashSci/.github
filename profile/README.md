@@ -28,7 +28,7 @@ Agent 就绪：内置 MCP，模型直接调用<br><br>
 <a href="https://slashsci.com/library/">了解 Library</a> · <a href="https://github.com/SlashSci/slashsci-library/releases/latest">下载</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/SlashSci/slashsci-todo"><picture><source media="(prefers-color-scheme: dark)" srcset="img/todo-dark.jpg"><img src="img/todo-light.jpg" alt="SlashSci Todo 面板" width="100%"></picture></a>
+<a href="https://github.com/SlashSci/slashsci-todo"><img src="img/todo-light.jpg" alt="SlashSci Todo 面板" width="100%"></a>
 <h3><a href="https://github.com/SlashSci/slashsci-todo">SlashSci Todo</a> <sub>内测中</sub></h3>
 <b>轻松待办，在角落随时待命。</b><br>
 光标碰到屏幕右上角，面板就滑出来<br>
