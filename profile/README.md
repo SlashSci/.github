@@ -12,7 +12,7 @@
 <a href="https://slashsci.com/library/#demo"><b>在线试用</b></a> ·
 <a href="https://slashsci.com/download/"><b>下载</b></a> ·
 <a href="https://slashsci.com/community/"><b>交流群</b></a> ·
-<a href="https://xybioinfo.feishu.cn/share/base/shrcnYgv3JESRb7W4mUVEw9qzxZ"><b>加入候补</b></a>
+<a href="https://xybioinfo.feishu.cn/share/base/shrcnYgv3JESRb7W4mUVEw9qzxZ"><b>申请 Beta 内测</b></a>
 </p>
 
 <table>
@@ -40,7 +40,7 @@ Library 里在读的文献也排在这里，一点就回到那篇<br><br>
 </tr>
 </table>
 
-<sub>Studio（科研构思与可视化工作流）开发中，Bot（个人科研助理）规划中。支持 macOS（Apple 芯片）和 Windows（64 位）；国内下载更快的副本在 <a href="https://gitcode.com/SlashSci">GitCode</a>。第二批 Beta 内测已开放，按候补先后发码；安装包可直接下载，绑定内测码后使用。</sub>
+<sub>Studio（科研构思与可视化工作流）开发中，Bot（个人科研助理）规划中。支持 macOS（Apple 芯片）和 Windows（64 位）；国内下载更快的副本在 <a href="https://gitcode.com/SlashSci">GitCode</a>。第二批 Beta 内测已开放，按申请先后发码；安装包可直接下载，绑定内测码后使用。</sub>
 
 <details>
 <summary><b>English</b></summary>
