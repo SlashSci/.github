@@ -40,7 +40,7 @@ Library 里在读的文献也排在这里，一点就回到那篇<br><br>
 </tr>
 </table>
 
-<sub>Studio（科研构思与可视化工作流）开发中，Bot（个人科研助理）规划中。支持 macOS（Apple 芯片）和 Windows（64 位）；国内下载更快的副本在 <a href="https://gitcode.com/SlashSci">GitCode</a>。阿尔法内测名额已满，安装包仍可下载，绑定内测码后使用。</sub>
+<sub>Studio（科研构思与可视化工作流）开发中，Bot（个人科研助理）规划中。支持 macOS（Apple 芯片）和 Windows（64 位）；国内下载更快的副本在 <a href="https://gitcode.com/SlashSci">GitCode</a>。第二批 Beta 内测开放 100 个名额，按候补先后发码；安装包可直接下载，绑定内测码后使用。</sub>
 
 <details>
 <summary><b>English</b></summary>
